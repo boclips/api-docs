@@ -61,7 +61,7 @@ dependencies {
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     // spring-restdocs-restassured 3.0.6 brings REST Assured 5, which does not run on the Groovy 5 that Spring Boot 4 manages.
-    testImplementation(platform("io.rest-assured:rest-assured-bom:6.3.0"))
+    testImplementation(platform("io.rest-assured:rest-assured-bom:7.0.0"))
     // The last released REST Assured modules: REST Docs 4 has only milestones and restdocs-api-spec 0.20 has none.
     testImplementation("org.springframework.restdocs:spring-restdocs-restassured:3.0.6")
     testImplementation("com.epages:restdocs-api-spec:0.20.2")
