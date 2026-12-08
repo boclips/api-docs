@@ -5,7 +5,7 @@ val authToken = providers.gradleProperty("authToken")
 
 plugins {
     id("org.asciidoctor.jvm.convert") version "4.0.5"
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
     id("org.jetbrains.kotlin.jvm") version "2.4.21"
     id("org.jetbrains.kotlin.plugin.spring") version "2.4.21"
@@ -67,7 +67,7 @@ dependencies {
     testImplementation("com.epages:restdocs-api-spec:0.20.2")
     testImplementation("com.epages:restdocs-api-spec-restassured:0.19.4")
 
-    testImplementation("com.github.boclips:videos:v2456")
+    testImplementation("com.github.boclips:videos:v2469")
     // The videos client brings feign at runtime only; the tests build its clients directly.
     testImplementation(platform("io.github.openfeign:feign-bom:13.6.1"))
     testImplementation("io.github.openfeign:feign-okhttp")
