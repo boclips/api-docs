@@ -11,7 +11,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.spring") version "2.5.0"
     id("com.adarshr.test-logger") version "4.0.0"
     id("org.kordamp.gradle.livereload") version "0.4.0"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
     id("com.epages.restdocs-api-spec") version "0.20.2"
 }
 
